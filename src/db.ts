@@ -1,8 +1,7 @@
 import fs from "fs";
 import path from "path";
 
-const DB_PATH = path.join(__dirname, "data.json");
-
+const DB_PATH = path.join(__dirname, "../src/data.json");
 export type Member = {
   id: string;
   name: string;
